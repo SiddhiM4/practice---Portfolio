@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Custom Styles (optional) */
+body {
+  @apply font-sans bg-gray-50 text-gray-900;
+  scroll-behavior: smooth;
+}
+
+section {
+  @apply py-16 px-6;
+}
+
+h2 {
+  @apply text-3xl font-bold mb-6 text-center;
+}
+
+a {
+  @apply cursor-pointer;
+}
